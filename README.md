@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 ## 👩‍💻 About Me<br><br>- 👋 Hi, I'm **Pooja Shree N**, a Computer Science Engineering graduate (2025).<br>- 📊 Aspiring Data Analyst passionate about turning raw data into meaningful insights.<br>- 🔍 Currently looking for **Entry-Level Data Analyst opportunities**, including startup opportunities.<br>- 🤝 Looking to collaborate on **Data Analytics, Python, SQL, Excel, and Power BI projects**.<br>- 💡 Looking for help with improving my skills in **Advanced SQL, Power BI, DAX, and real-world data analysis**.<br>- 🌱 Currently learning **Data Analytics, Data Visualization, and Business Intelligence**.<br>- 💬 Ask me about **Python, SQL, Pandas, NumPy, Excel, Data Cleaning, and Exploratory Data Analysis**.<br>- 🚀 Interested in working on real-world datasets and building data-driven projects.<br>- 🎯 Fun Fact: I love finding patterns in data just as much as finding patterns in my favourite music playlists! 🎶
 
 
